@@ -37,9 +37,9 @@
 
 #### 👯 Check out my recent followers
 
+- [honeydatax](https://github.com/honeydatax)
 - [lxlynx](https://github.com/lxlynx)
 - [huihui-hr](https://github.com/huihui-hr)
 - [sunby](https://github.com/sunby)
 - [wensiyuanseven](https://github.com/wensiyuanseven)
-- [hrabanazviking](https://github.com/hrabanazviking)
 
