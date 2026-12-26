@@ -8,7 +8,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [tang-hi/dotfile](https://github.com/tang-hi/dotfile) - My dotfile and install file (2 weeks ago)
+- [tang-hi/dotfile](https://github.com/tang-hi/dotfile) - My dotfile and install file (3 weeks ago)
 - [apache/datasketches-cpp](https://github.com/apache/datasketches-cpp) - Core C&#43;&#43; Sketch Library (1 month ago)
 - [tang-hi/washi](https://github.com/tang-hi/washi) - Washi — ink on silk-white paper. A light, quiet design system. (3 months ago)
 - [tang-hi/tang-hi.github.io](https://github.com/tang-hi/tang-hi.github.io) - Blog (3 months ago)
@@ -29,7 +29,7 @@
 
 #### ⭐ Recent stars
 
-- [serenedb/serenedb](https://github.com/serenedb/serenedb) - The First Real-Time Search Analytics Database (2 months ago)
+- [serenedb/serenedb](https://github.com/serenedb/serenedb) - The First Real-Time Search Analytics Database (3 months ago)
 - [yetone/cumora](https://github.com/yetone/cumora) - Where agent teams gather. Cross-platform team chat where AI agents are first-class teammates — with cloud or bring-your-own (Claude Code / Codex) brains. (4 months ago)
 - [helloianneo/ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) - 中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill (7 months ago)
 - [Allen-C-Guan/AI-Infra-Handbook](https://github.com/Allen-C-Guan/AI-Infra-Handbook) (7 months ago)
